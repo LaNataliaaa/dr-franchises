@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>dr-franchises Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <div id="dashboard" class="hidden">
+        <div class="dashboard-container">
+            <div class="dashboard-header">
+                <h1><i class="fas fa-building"></i> <span id="franchise-name">Mi Franquicia</span></h1>
+                <button class="close-btn" onclick="closeDashboard()"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <i class="fas fa-star stat-icon"></i>
+                    <div class="stat-value" id="stat-rating">0.0</div>
+                    <div class="stat-label">Valoración</div>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-vault stat-icon"></i>
+                    <div class="stat-value" id="stat-vault">$0</div>
+                    <div class="stat-label">Caja Fuerte</div>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-level-up stat-icon"></i>
+                    <div class="stat-value" id="stat-level">1</div>
+                    <div class="stat-label">Nivel</div>
+                </div>
+                <div class="stat-card">
+                    <i class="fas fa-users stat-icon"></i>
+                    <div class="stat-value" id="stat-employees">0</div>
+                    <div class="stat-label">Empleados</div>
+                </div>
+            </div>
+            <div class="section">
+                <h2><i class="fas fa-clock-rotate-left"></i> Últimas Transacciones</h2>
+                <div id="transactions-list" class="transactions-list"></div>
+            </div>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
